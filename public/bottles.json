@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "capacity": "1 Liter",
+    "material": "Plastic",
+    "price": 30,
+    "color": "Transparent",
+    "image": "https://via.placeholder.com/200x300?text=Aquafina"
+  },
+  {
+    "id": 2,
+    "brand": "Kinley",
+    "capacity": "500 ml",
+    "material": "Plastic",
+    "price": 20,
+    "color": "Transparent",
+    "image": "https://via.placeholder.com/200x300?text=Kinley"
+  },
+  {
+    "id": 3,
+    "brand": "Bisleri",
+    "capacity": "2 Liter",
+    "material": "Plastic",
+    "price": 50,
+    "color": "Transparent",
+    "image": "https://via.placeholder.com/200x300?text=Bisleri"
+  },
+  {
+    "id": 4,
+    "brand": "Milton",
+    "capacity": "750 ml",
+    "material": "Steel",
+    "price": 450,
+    "color": "Silver",
+    "image": "https://via.placeholder.com/200x300?text=Milton"
+  },
+  {
+    "id": 5,
+    "brand": "Cello",
+    "capacity": "1 Liter",
+    "material": "Plastic",
+    "price": 150,
+    "color": "Blue",
+    "image": "https://via.placeholder.com/200x300?text=Cello"
+  },
+  {
+    "id": 6,
+    "brand": "Tupperware",
+    "capacity": "750 ml",
+    "material": "Plastic",
+    "price": 650,
+    "color": "Pink",
+    "image": "https://via.placeholder.com/200x300?text=Tupperware"
+  },
+  {
+    "id": 7,
+    "brand": "Nike",
+    "capacity": "600 ml",
+    "material": "Plastic",
+    "price": 900,
+    "color": "Black",
+    "image": "https://via.placeholder.com/200x300?text=Nike"
+  },
+  {
+    "id": 8,
+    "brand": "Adidas",
+    "capacity": "700 ml",
+    "material": "Plastic",
+    "price": 850,
+    "color": "White",
+    "image": "https://via.placeholder.com/200x300?text=Adidas"
+  },
+  {
+    "id": 9,
+    "brand": "Camelbak",
+    "capacity": "1.5 Liter",
+    "material": "Steel",
+    "price": 1200,
+    "color": "Green",
+    "image": "https://via.placeholder.com/200x300?text=Camelbak"
+  },
+  {
+    "id": 10,
+    "brand": "Hydro Flask",
+    "capacity": "1 Liter",
+    "material": "Steel",
+    "price": 1800,
+    "color": "Red",
+    "image": "https://via.placeholder.com/200x300?text=Hydro+Flask"
+  }
+]
